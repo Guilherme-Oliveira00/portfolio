@@ -1,0 +1,310 @@
+@import url('https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Space+Grotesk:wght@400;600;700&display=swap');
+
+:root {
+  /* Fundos e superfícies */
+  --cor-fundo: #0b0a14;
+  --cor-fundo-card: #151326;
+  --cor-fundo-elevado: #1e1b36;
+
+  /* Textos */
+  --cor-texto: #f4f4fb;
+  --cor-texto-secundario: #a8a6c4;
+
+  /* Cores neon */
+  --neon-ciano: #00f0ff;
+  --neon-rosa: #ff2a85;
+  --neon-roxo: #9d4edd;
+
+  /* Tipografia */
+  --fonte-retro: 'Press Start 2P', monospace;
+  --fonte-texto: 'Space Grotesk', sans-serif;
+}
+
+body {
+  background-color: var(--cor-fundo);
+  color: var(--cor-texto);
+  font-family: var(--fonte-texto);
+  line-height: 1.6;
+}
+
+h1,
+h2,
+h3,
+.logo {
+  font-family: var(--fonte-retro);
+  line-height: 1.4;
+}
+
+/* Containers e espaçamento padrão das seções */
+.cabecalho-container,
+.apresentacao-container,
+.sobre-container,
+#projetos,
+.habilidades-container,
+.contato-container,
+.rodape-container {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+section {
+  padding: 64px 0;
+}
+
+section h2 {
+  font-size: 1.15rem;
+  color: var(--neon-ciano);
+  margin-bottom: 24px;
+  text-shadow: 0 0 8px rgba(0, 240, 255, 0.35);
+}
+
+/* 1. CABEÇALHO E NAVEGAÇÃO (HEADER / NAV) */
+header {
+  background-color: rgba(11, 10, 20, 0.92);
+  border-bottom: 2px solid var(--neon-roxo);
+  box-shadow: 0 0 15px rgba(157, 78, 221, 0.3);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  padding: 16px 0;
+}
+
+.cabecalho-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 14px;
+}
+
+.logo {
+  color: var(--neon-ciano);
+  font-size: 0.9rem;
+  text-align: center;
+  text-shadow: 0 0 8px rgba(0, 240, 255, 0.6);
+}
+
+nav ul {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 14px;
+}
+
+nav a {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--cor-texto-secundario);
+  transition: color 0.2s ease, text-shadow 0.2s ease;
+}
+
+nav a:hover {
+  color: var(--neon-rosa);
+  text-shadow: 0 0 8px rgba(255, 42, 133, 0.7);
+}
+
+/* 2. SEÇÃO INÍCIO (HERO / H1) */
+#inicio {
+  padding: 72px 0;
+  border-bottom: 1px solid rgba(0, 240, 255, 0.15);
+}
+
+.apresentacao-texto > p:first-child {
+  color: var(--neon-rosa);
+  font-weight: 700;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  font-size: 0.85rem;
+  margin-bottom: 12px;
+}
+
+.apresentacao-texto h1 {
+  font-size: 1.5rem;
+  color: var(--cor-texto);
+  text-shadow: 0 0 12px rgba(0, 240, 255, 0.35);
+  margin-bottom: 20px;
+}
+
+.apresentacao-texto p:last-of-type {
+  color: var(--cor-texto-secundario);
+  max-width: 620px;
+  margin-bottom: 28px;
+}
+
+.apresentacao-texto a {
+  display: inline-block;
+  padding: 12px 22px;
+  border: 2px solid var(--neon-ciano);
+  color: var(--neon-ciano);
+  font-family: var(--fonte-retro);
+  font-size: 0.75rem;
+  border-radius: 4px;
+  box-shadow: 0 0 10px rgba(0, 240, 255, 0.25);
+  transition: background-color 0.2s ease, color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.apresentacao-texto a:hover {
+  background-color: var(--neon-ciano);
+  color: var(--cor-fundo);
+  box-shadow: 0 0 18px rgba(0, 240, 255, 0.75);
+}
+
+/* 3. SEÇÃO SOBRE */
+.sobre-container p {
+  color: var(--cor-texto-secundario);
+  max-width: 760px;
+  margin-bottom: 16px;
+}
+
+.sobre-container p:last-child {
+  margin-bottom: 0;
+}
+
+/* 4. SEÇÃO PROJETOS */
+.projetos-container {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 24px;
+}
+
+.projeto-card {
+  background-color: var(--cor-fundo-card);
+  border: 1px solid rgba(0, 240, 255, 0.35);
+  border-radius: 8px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.projeto-card:hover {
+  transform: translateY(-4px);
+  border-color: var(--neon-rosa);
+  box-shadow: 0 0 18px rgba(255, 42, 133, 0.28);
+}
+
+.projeto-card img {
+  width: 100%;
+  height: 190px;
+  object-fit: cover;
+  border-bottom: 1px solid rgba(157, 78, 221, 0.4);
+}
+
+.projeto-conteudo {
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  gap: 14px;
+}
+
+.projeto-conteudo h3 {
+  font-size: 0.95rem;
+  color: var(--cor-texto);
+}
+
+.projeto-conteudo p {
+  color: var(--cor-texto-secundario);
+  font-size: 0.95rem;
+  flex: 1;
+}
+
+.projeto-stack {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.projeto-stack li {
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: var(--neon-ciano);
+  background-color: var(--cor-fundo-elevado);
+  border: 1px solid rgba(0, 240, 255, 0.3);
+  padding: 4px 10px;
+  border-radius: 4px;
+}
+
+.projeto-links {
+  display: flex;
+  gap: 12px;
+  margin-top: 6px;
+}
+
+.projeto-links a {
+  font-size: 0.85rem;
+  font-weight: 700;
+  padding: 8px 14px;
+  border-radius: 4px;
+  border: 1px solid var(--neon-rosa);
+  color: var(--cor-texto);
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.projeto-links a:first-child {
+  background-color: var(--neon-rosa);
+  color: var(--cor-fundo);
+}
+
+.projeto-links a:hover {
+  background-color: var(--neon-ciano);
+  border-color: var(--neon-ciano);
+  color: var(--cor-fundo);
+}
+
+/* 5. SEÇÃO HABILIDADES */
+.habilidades-container ul {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 12px;
+}
+
+.habilidades-container li {
+  background-color: var(--cor-fundo-card);
+  border-left: 4px solid var(--neon-roxo);
+  padding: 14px 18px;
+  border-radius: 0 6px 6px 0;
+  color: var(--cor-texto);
+  font-weight: 600;
+}
+
+/* 6. SEÇÃO CONTATO */
+.contato-container p {
+  color: var(--cor-texto-secundario);
+  margin-bottom: 20px;
+}
+
+.contato-container ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+}
+
+.contato-container a {
+  display: inline-block;
+  padding: 10px 18px;
+  border: 1px solid var(--neon-ciano);
+  color: var(--neon-ciano);
+  border-radius: 4px;
+  font-weight: 600;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.contato-container a:hover {
+  background-color: var(--neon-ciano);
+  color: var(--cor-fundo);
+}
+
+/* 7. RODAPÉ */
+footer {
+  border-top: 2px solid var(--neon-roxo);
+  background-color: var(--cor-fundo-card);
+  padding: 24px 0;
+  text-align: center;
+  margin-top: 32px;
+}
+
+.rodape-container p {
+  color: var(--cor-texto-secundario);
+  font-size: 0.9rem;
+}

@@ -1,0 +1,32 @@
+@media (min-width: 768px) {
+  .cabecalho-container {
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 16px;
+  }
+
+  .logo {
+    text-align: left;
+    font-size: 0.9rem;
+  }
+
+  .apresentacao-texto h1 {
+    font-size: 1.55rem;
+  }
+
+  .habilidades-container ul {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 1024px) {
+  .apresentacao-texto h1 {
+    font-size: 1.9rem;
+  }
+
+  .projetos-container {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 28px;
+  }
+}
