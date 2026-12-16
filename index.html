@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfólio | Guilherme Oliveira</title>
+</head>
+<body>
+
+    <!-- CABEÇALHO: topo do site com seu nome/logo e o menu de navegação -->
+    <header>
+        <div class="cabecalho-container">
+            <a href="#inicio" class="logo">Guilherme Oliveira Pereira</a>
+
+            <nav aria-label="Navegação principal">
+                <ul>
+                    <li><a href="#inicio">Início</a></li>
+                    <li><a href="#sobre">Sobre</a></li>
+                    <li><a href="#projetos">Projetos</a></li>
+                    <li><a href="#habilidades">Habilidades</a></li>
+                    <li><a href="#contato">Contato</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- CONTEÚDO PRINCIPAL: tudo o que faz parte do corpo principal do portfólio -->
+    <main>
+
+        <!-- SEÇÃO 1: Apresentação (Hero) -->
+        <section id="inicio">
+            <div class="apresentacao-container">
+                <div class="apresentacao-texto">
+                    <p>Desenvolvedor Front-end Júnior</p>
+                    <h1>Olá, eu sou o Guilherme</h1>
+                    <p>Desenvolvedor Front-end júnior com foco em tecnologias web modernas. Apaixonado por criar experiências de usuário intuitivas e eficientes, com conhecimentos em HTML5, CSS3, JavaScript e ferramentas de versionamento como Git e GitHub.</p>
+                    <a href="#projetos">Ver meus projetos</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- SEÇÃO 2: Sobre mim -->
+        <section id="sobre">
+            <div class="sobre-container">
+                <h2>Sobre mim</h2>
+               <p>
+                    Sou graduado em Análise e Desenvolvimento de Sistemas pela UNIASSELVI e estou
+                    em transição de carreira após 12 anos atuando na área hospitalar, trazendo
+                    disciplina operacional, resolução de problemas sob pressão e trabalho em equipe.
+                </p>
+                <p>
+                    Atualmente foco na construção de interfaces web responsivas com HTML5, CSS3,
+                    JavaScript puro, manipulação do DOM e consumo de APIs REST, evoluindo passo a
+                    passo rumo a TypeScript e React.
+                </p>
+            </div>
+        </section>
+
+        <!-- SEÇÃO 3: Projetos (usando div para agrupar e article para cada projeto) -->
+        <section id="projetos">
+            <h2>Meus Projetos</h2>
+
+            <div class="projetos-container">
+
+                <!-- Cada <article> representa um projeto independente -->
+                <article class="projeto-card">
+                    <img src="/img/cinelumina.png" alt="Prévia do Projeto CineLumina" width="320" height="180">
+                    <div class="projeto-conteudo">
+                        <h3>CineLumina</h3>
+                        <p>Aplicação web feita com HTML5, CSS3 e JavaScript puro para buscar filmes por clima ou gênero via API do TMDB e descobrir onde assistir no Brasil.</p>
+                        <ul class="projeto-stack">
+                            <li>HTML5</li>
+                            <li>CSS3</li>
+                            <li>JavaScript</li>
+                            <li>API TMDB</li>
+                        </ul>
+                        <div class="projeto-links">
+                            <a href="https://guilherme-oliveira00.github.io/CineLumina/" target="_blank" rel="noopener noreferrer">Ver projeto</a>
+                            <a href="https://github.com/Guilherme-Oliveira00/CineLumina" target="_blank" rel="noopener noreferrer">Ver código</a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="projeto-card">
+                    <img src="/img/Stellaron-hunters.png" alt="Prévia do Projeto Stellaron Hunters" width="320" height="180">
+                    <div class="projeto-conteudo">
+                        <h3>Stellaron Hunters</h3>
+                        <p>Landing page interativa inspirada nos Caçadores de Stellaron (Honkai: Star Rail), construída com HTML5, CSS3 puro e JavaScript para treinar manipulação do DOM e responsividade.</p>
+                        <ul class="projeto-stack">
+                            <li>HTML5</li>
+                            <li>CSS3</li>
+                            <li>JavaScript</li>
+                            <li>DOM</li>
+                        </ul>
+                        <div class="projeto-links">
+                            <a href="https://guilherme-oliveira00.github.io/landing-page-stellaron-hunters/" target="_blank" rel="noopener noreferrer">Ver projeto</a>
+                            <a href="https://github.com/Guilherme-Oliveira00/landing-page-stellaron-hunters" target="_blank" rel="noopener noreferrer">Ver código</a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="projeto-card">
+                    <img src="/img/vitrine-snes.png" alt="Prévia do Projeto Vitrine de Jogos de Super Nintendo" width="320" height="180">
+                    <div class="projeto-conteudo">
+                        <h3>Vitrine de Jogos de Super Nintendo</h3>
+                        <p>Galeria web responsiva com estética retrô dedicada a clássicos de Super Nintendo, focada na organização do layout, CSS Grid e adaptação Mobile First.</p>
+                        <ul class="projeto-stack">
+                            <li>HTML5</li>
+                            <li>CSS3</li>
+                            <li>CSS Grid</li>
+                            <li>Mobile First</li>
+                        </ul>
+                        <div class="projeto-links">
+                            <a href="https://guilherme-oliveira00.github.io/vitrine-de-jogos-snes/" target="_blank" rel="noopener noreferrer">Ver projeto</a>
+                            <a href="https://github.com/Guilherme-Oliveira00/vitrine-de-jogos-snes" target="_blank" rel="noopener noreferrer">Ver código</a>
+                        </div>                  
+                    </div>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- SEÇÃO 4: Habilidades -->
+        <section id="habilidades">
+            <div class="habilidades-container">
+                <h2>Habilidades</h2>
+                <ul>
+                    <li>HTML5</li>
+                    <li>CSS3 (Flexbox, Grid e Responsividade)</li>
+                    <li>JavaScript (DOM e Consumo de APIs REST)</li>
+                    <li>Git e GitHub</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- SEÇÃO 5: Contato -->
+        <section id="contato">
+            <div class="contato-container">
+                <h2>Contato</h2>
+                <p>Gostou do meu trabalho? Entre em contato comigo pelos links abaixo:</p>
+                <ul>
+                    <li><a href="mailto:agitashade00@gmail.com">E-mail</a></li>
+                    <li><a href="https://github.com/Guilherme-Oliveira00" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+                    <li><a href="https://www.linkedin.com/in/guilherme-oliveira93/" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+                </ul>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- RODAPÉ: informações finais do site -->
+    <footer>
+        <div class="rodape-container">
+           <p>&copy; 2026 Guilherme Oliveira Pereira. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
